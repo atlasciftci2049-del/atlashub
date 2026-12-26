@@ -1,0 +1,7 @@
+name = "atlashub-ai-admin"
+main = "atlashub-ai-worker.js"
+compatibility_date = "2026-12-26"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGIN = "https://atlasciftci2049-del.github.io"
