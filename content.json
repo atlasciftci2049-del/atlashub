@@ -1,4 +1,11 @@
 {
-  "movies": [],
+  "movies": [
+    {
+      "title": "Hoss",
+      "img": "https://macmoto.com.tr/cf-moto-nk-150-kumanda-paneli-takim-kutuk-38988",
+      "meta": "hhh",
+      "group": "trend"
+    }
+  ],
   "episodes": []
 }
